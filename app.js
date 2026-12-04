@@ -194,7 +194,9 @@ function renderSetup(conn) {
   $('u-pair').textContent = LS.get('token', '') ? 'Check connection' : 'Pair this phone';
 }
 async function pairOrCheck() {
-  const url = $('u-url').value.trim(); const msg = $('u-msg'); msg.hidden = false; msg.className = 'notice';
+  // Workspace accounts get /a/macros/<domain>/s/...; the plain /macros/s/... form is the one that works without a Google sign-in
+  const url = $('u-url').value.trim().replace(/^https:\/\/script\.google\.com\/a\/macros\/[^/]+\/s\//, 'https://script.google.com/macros/s/').replace(/\?.*$/, '');
+  $('u-url').value = url; const msg = $('u-msg'); msg.hidden = false; msg.className = 'notice';
   if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(url)) { msg.className = 'notice err'; msg.textContent = 'That does not look like the backend address. It ends in /exec.'; return; }
   LS.set('url', url); $('u-pair').disabled = true;
   try {

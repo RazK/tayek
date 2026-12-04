@@ -1,5 +1,5 @@
 /* Tayek service worker: app shell cache + Android share target. */
-const CACHE = 'tayek-v1';
+const CACHE = 'tayek-v2';
 const SHELL = ['./', 'index.html', 'theme.css', 'app.css', 'app.js', 'logo.svg', 'manifest.webmanifest', 'icons/icon-192.png'];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
