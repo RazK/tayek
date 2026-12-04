@@ -1,0 +1,37 @@
+/* Tayek theme: Workbench.
+   Every color, font and shape value lives here. To restyle the app, change this file only. */
+:root {
+  /* palette, sampled from the film-rolls photo */
+  --oak: #8C6548;
+  --dark-oak: #3F2D23;
+  --label: #EDE6D3;
+  --zinc: #B7C2D7;
+  --concrete: #A5A5A7;
+
+  /* roles */
+  --ground: var(--label);
+  --card: #FBF8F0;
+  --text: var(--dark-oak);
+  --muted: #5E4A3E;
+  --accent: var(--oak);
+  --on-accent: #FFFFFF;
+  --on-accent-muted: #F3E7DA;
+  --chip: var(--zinc);
+  --on-chip: #1F2A3D;
+  --warn: #F4D9A6;
+  --on-warn: #4A2E00;
+  --danger: #8E2B1E;
+
+  /* type */
+  --font-head: 'Secular One', 'Heebo', sans-serif;
+  --font-body: 'Heebo', system-ui, sans-serif;
+  --font-num: 'Heebo', system-ui, sans-serif;
+  --weight-num: 700;
+
+  /* shape */
+  --radius: 10px;
+  --radius-pill: 22px;
+  --stroke: 2px solid var(--dark-oak);
+  --bar-height: 14px;
+  --shadow: none;
+}
