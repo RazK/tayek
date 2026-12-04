@@ -53,11 +53,10 @@
 </main>
 
 <!-- 3. Confirm -->
-<main class="screen" id="s-confirm">
+<main class="screen tight" id="s-confirm">
   <div class="row"><button class="iconbtn" id="c-back" aria-label="Back">
     <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
     <h1>Confirm expense</h1></div>
-  <div class="notice" id="c-note" hidden></div>
   <div class="row" style="align-items: flex-start">
     <button id="c-zoom" aria-label="Zoom the receipt photo" style="padding: 0; border: 0; background: none"><img class="thumb" id="c-thumb" alt=""></button>
     <div class="two grow"><span class="muted" id="c-receipt"></span><span class="muted">Tap the photo to zoom</span></div>
@@ -68,8 +67,10 @@
     <div class="field" id="f-amount"><label for="i-amount">Amount (&#8362;)</label><input id="i-amount" type="number" inputmode="decimal" step="0.01"></div>
   </div>
   <div class="field"><label for="i-desc">Description</label><input id="i-desc" autocomplete="off"></div>
-  <div class="field"><label for="i-cat">Category</label><select id="i-cat"></select></div>
-  <div class="field"><label for="i-paid">Paid with</label><input id="i-paid" autocomplete="off"></div>
+  <div class="grid2">
+    <div class="field"><label for="i-cat">Category</label><select id="i-cat"></select></div>
+    <div class="field"><label for="i-paid">Paid with</label><input id="i-paid" autocomplete="off"></div>
+  </div>
   <div class="field"><span class="label">Status</span>
     <div class="seg" id="i-status">
       <button type="button" aria-pressed="true">Business</button>
@@ -77,9 +78,10 @@
       <button type="button" aria-pressed="false">Check with Amir</button>
     </div></div>
   <div class="field"><label for="i-note">Project note (optional)</label><input id="i-note" autocomplete="off"></div>
-  <div class="sticky-actions">
-    <button class="btn ghost grow" id="c-discard">Discard</button>
-    <button class="btn grow" id="c-ok">Confirm</button>
+  <div class="sticky-actions" style="flex-direction: column">
+    <div class="notice" id="c-note" hidden></div>
+    <div class="row" style="gap: 12px"><button class="btn ghost grow" id="c-discard">Discard</button>
+    <button class="btn grow" id="c-ok">Confirm</button></div>
   </div>
 </main>
 
@@ -105,7 +107,7 @@
 </main>
 
 <!-- 6. Setup -->
-<main class="screen" id="s-setup">
+<main class="screen tight" id="s-setup">
   <div class="row"><button class="iconbtn" id="u-back" aria-label="Back">
     <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
     <h1>Setup</h1></div>
@@ -115,7 +117,7 @@
   <div class="notice" id="u-msg" hidden></div>
   <section class="card"><span class="label">Connections</span><div class="list" id="u-conn"></div></section>
   <section class="card"><span class="label">Install</span>
-    <div>Chrome menu, then "Add to Home screen". After that Tayek appears in the Android Share menu.</div></section>
+    <div class="muted">Chrome menu, "Add to Home screen". Tayek then appears in the Share menu.</div></section>
 </main>
 
 <dialog id="zoom"><img id="zoom-img" alt="Receipt photo, full size"><form method="dialog" style="margin-top: 8px"><button class="btn ghost" style="width: 100%">Close</button></form></dialog>
